@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#080b14">
+    <meta name="description" content="Nova is a modern, responsive calculator with live results, keyboard support, and calculation history.">
+    <title>Nova | Smart Calculator</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <main class="app-container">
+        <section class="calculator" aria-label="Calculator">
+            <header class="top-bar">
+                <div class="brand">
+                    <div class="brand-icon" aria-hidden="true">N</div>
+                    <div>
+                        <h1>nova<span>.</span></h1>
+                        <p>SMART CALCULATOR</p>
+                    </div>
+                </div>
+
+                <div class="status">
+                    <span class="status-dot" aria-hidden="true"></span>
+                    READY
+                </div>
+            </header>
+
+            <section class="display-area" aria-label="Calculator display" aria-live="polite">
+                <div class="display-label">CALCULATION</div>
+                <div id="expression" class="expression">0</div>
+
+                <div class="result-area">
+                    <span class="result-label">RESULT</span>
+                    <output id="result">0</output>
+                </div>
+            </section>
+
+            <div class="divider" aria-hidden="true"></div>
+
+            <div class="keypad" id="keypad" aria-label="Calculator keys">
+                <button type="button" class="key utility" data-action="clear" aria-label="Clear all">AC</button>
+                <button type="button" class="key utility" data-action="delete" aria-label="Delete last character">⌫</button>
+                <button type="button" class="key utility" data-value="%" aria-label="Remainder">%</button>
+                <button type="button" class="key operator" data-value="/" aria-label="Divide">÷</button>
+
+                <button type="button" class="key" data-value="7">7</button>
+                <button type="button" class="key" data-value="8">8</button>
+                <button type="button" class="key" data-value="9">9</button>
+                <button type="button" class="key operator" data-value="*" aria-label="Multiply">×</button>
+
+                <button type="button" class="key" data-value="4">4</button>
+                <button type="button" class="key" data-value="5">5</button>
+                <button type="button" class="key" data-value="6">6</button>
+                <button type="button" class="key operator" data-value="-" aria-label="Subtract">−</button>
+
+                <button type="button" class="key" data-value="1">1</button>
+                <button type="button" class="key" data-value="2">2</button>
+                <button type="button" class="key" data-value="3">3</button>
+                <button type="button" class="key operator" data-value="+" aria-label="Add">+</button>
+
+                <button type="button" class="key zero" data-value="0">0</button>
+                <button type="button" class="key" data-value=".">.</button>
+                <button type="button" class="key equals" data-action="calculate" aria-label="Calculate">=</button>
+            </div>
+
+            <footer class="calculator-footer">
+                <span>Designed for simplicity.</span>
+                <span>⌨ Keyboard enabled</span>
+            </footer>
+        </section>
+
+        <aside class="history-panel" aria-label="Calculation history">
+            <div class="history-heading">
+                <div>
+                    <p class="eyebrow">YOUR ACTIVITY</p>
+                    <h2>History</h2>
+                </div>
+                <button type="button" id="clear-history" class="clear-history">Clear</button>
+            </div>
+
+            <div id="history-list" class="history-list">
+                <div class="empty-history">
+                    <span aria-hidden="true">◷</span>
+                    <p>No calculations yet</p>
+                    <small>Your recent results will appear here.</small>
+                </div>
+            </div>
+
+            <div class="history-footer">
+                <span class="status-dot" aria-hidden="true"></span>
+                ALL SYSTEMS OPERATIONAL
+            </div>
+        </aside>
+    </main>
+</body>
+</html>
